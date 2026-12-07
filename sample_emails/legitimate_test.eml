@@ -1,0 +1,40 @@
+Return-Path: <noreply@github.com>
+Delivered-To: mirko@azienda-locale.it
+Received: from mx.azienda-locale.it (10.0.0.5) by mailstore.azienda-locale.it with ESMTP id 445566; Mon, 07 Dec 2026 09:30:12 +0100
+Received: from out-19.smtp.github.com (192.30.252.202) by mx.azienda-locale.it with ESMTPS id 778899; Mon, 07 Dec 2026 09:30:10 +0100
+Authentication-Results: mx.azienda-locale.it;
+       spf=pass (azienda-locale.it: domain of noreply@github.com designates 192.30.252.202 as permitted sender) smtp.mailfrom=noreply@github.com;
+       dkim=pass header.i=@github.com header.s=pf2023;
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=github.com
+From: "GitHub" <noreply@github.com>
+To: <mirko@azienda-locale.it>
+Subject: [GitHub] A new SSH key was added to your account
+Date: Mon, 07 Dec 2026 09:30:08 +0100
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="gh_boundary_001"
+
+--gh_boundary_001
+Content-Type: text/plain; charset="UTF-8"
+
+Hi there,
+
+A new SSH key was added to your GitHub account on 07 Dec 2026.
+If you recognize this activity, no further action is required.
+Review your security settings here: https://github.com/settings/keys
+
+Thanks,
+The GitHub Team
+
+--gh_boundary_001
+Content-Type: text/html; charset="UTF-8"
+
+<html>
+<body>
+  <p>Hi there,</p>
+  <p>A new SSH key was added to your GitHub account on 07 Dec 2026.</p>
+  <p>If you recognize this activity, no further action is required.</p>
+  <p>Review your security settings here: <a href="https://github.com/settings/keys">https://github.com/settings/keys</a></p>
+  <p>Thanks,<br>The GitHub Team</p>
+</body>
+</html>
+--gh_boundary_001--

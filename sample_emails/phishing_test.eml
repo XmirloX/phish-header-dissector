@@ -1,0 +1,38 @@
+Return-Path: <bounce-9921@mail-promo-server.xyz>
+Delivered-To: vittima@azienda-locale.it
+Received: from mx.azienda-locale.it (10.0.0.5) by mailstore.azienda-locale.it with ESMTP id 998877; Sun, 06 Dec 2026 14:15:10 +0100
+Received: from unknown-vps.hostinger-node.ru (185.220.101.45) by mx.azienda-locale.it with ESMTP id 112233; Sun, 06 Dec 2026 14:15:08 +0100
+Authentication-Results: mx.azienda-locale.it;
+       spf=fail (azienda-locale.it: domain of bounce-9921@mail-promo-server.xyz does not designate 185.220.101.45 as permitted sender) smtp.mailfrom=bounce-9921@mail-promo-server.xyz;
+       dkim=none;
+       dmarc=fail (p=REJECT sp=REJECT dis=NONE) header.from=paypal.com
+From: "PayPal Security Team" <service@paypal.com>
+Reply-To: <urgent-verification@support-desk-security.com>
+To: <vittima@azienda-locale.it>
+Subject: [URGENTE] Il tuo account e stato sospeso per attivita insolita
+Date: Sun, 06 Dec 2026 14:15:05 +0100
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="boundary_12345"
+
+--boundary_12345
+Content-Type: text/plain; charset="UTF-8"
+
+Gentile cliente,
+Abbiamo rilevato un accesso non autorizzato al tuo account.
+Hai 24 ore di tempo per verificare la tua identita prima della chiusura definitiva.
+Accedi qui: https://www.paypal.com/it/signin
+
+--boundary_12345
+Content-Type: text/html; charset="UTF-8"
+
+<html>
+<body>
+  <p>Gentile cliente,</p>
+  <p>Abbiamo rilevato un <b>accesso non autorizzato</b> al tuo account da un dispositivo sconosciuto.</p>
+  <p>Hai <b>24 ore di tempo</b> per verificare la tua identita prima della chiusura definitiva del conto.</p>
+  <p>Clicca sul link sottostante per sbloccare subito:</p>
+  <p><a href="http://xn--pypal-4ve.com/login-verify?id=8821">https://www.paypal.com/it/signin</a></p>
+  <p>Cordiali saluti,<br>Sicurezza PayPal</p>
+</body>
+</html>
+--boundary_12345--
